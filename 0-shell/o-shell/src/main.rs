@@ -14,6 +14,7 @@ use std::time::{Duration, SystemTime};
 //other crate
 use colored::*;
 use hostname::get;
+//nix crate
 use nix::sys::signal::{self, SigHandler, Signal};
 use nix::unistd::Pid;
 
